@@ -1,7 +1,6 @@
-| HOME | INTRODUCTION |
-|[HOME](https://github.com/Nabaouladyaich/Test/wiki/Home)|--------------|
-
-
+| TABLE OF CONTENTS                                | HOME                                             | INTRODUCTION                                             |
+|--------------------------------------------------|--------------------------------------------------|----------------------------------------------------------|
+| https://github.com/Nabaouladyaich/Test/wiki/Home | https://github.com/Nabaouladyaich/Test/wiki/Home | https://github.com/Nabaouladyaich/Test/wiki/INTRODUCTION |
 
 
 
